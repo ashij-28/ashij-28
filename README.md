@@ -16,6 +16,7 @@
 
 ## Featured Projects
 
+- [DeveloperPortfolio](https://github.com/ashij-28/DeveloperPortfolio) – Linux, Bash scripting, REST APIs, resume and roadmap                                         ([live site](https://ashij-28.github.io/DeveloperPortfolio))
 - [CSE103 Lab — LAB 3](https://github.com/ashij-28/cse103-lab-LAB3)
   Git workflows, API interaction, and Markdown documentation
 - [PennyWise — Financial Literacy Web App](https://github.com/ashij-28/capstone-Aashi-lab5)
